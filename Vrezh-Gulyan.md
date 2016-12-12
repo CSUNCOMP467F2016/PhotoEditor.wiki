@@ -1,3 +1,3 @@
-**Home Controller **
+**Home Controller**
 
 **Edit Controller**
